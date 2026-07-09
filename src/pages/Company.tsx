@@ -13,7 +13,12 @@ const timeline = [
 ]
 
 const team = [
-  { name: 'Founder', role: 'Founder & CEO', image: IMAGES.team[0] },
+  {
+    name: 'Abbas Siadati',
+    role: 'CEO, SarSabz Distribution · Co-Founder, Bamdad Heren Manufacturing',
+    image: IMAGES.team[0],
+    bio: 'Abbas Siadati is a business leader with over 20 years of experience in sales, market development, and the food industry. He serves as CEO of SarSabz Distribution and is a co-founder of Bamdad Heren Manufacturing. His expertise includes building and managing distribution networks, developing strategic brand partnerships, leading high-performing sales teams, and driving sustainable business growth through strong customer relationships and market expansion.',
+  },
   { name: 'Co-Founder', role: 'Co-Founder', image: IMAGES.team[1] },
   { name: 'Operations', role: 'Operations Director', image: IMAGES.team[2] },
   { name: 'Manufacturing', role: 'Head of Manufacturing', image: IMAGES.team[3] },
@@ -139,8 +144,26 @@ export default function Company() {
           <FadeIn>
             <SectionHeading title="Our Team" subtitle="Experienced leaders driving product innovation and growth" />
           </FadeIn>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
-            {team.map((member, i) => (
+
+          <FadeIn delay={80}>
+            <div className="grid lg:grid-cols-[240px_1fr] gap-8 lg:gap-12 items-start mb-16 p-8 md:p-10 rounded-3xl bg-moong-gray">
+              <div className="w-40 h-40 lg:w-60 lg:h-60 mx-auto lg:mx-0 rounded-full overflow-hidden shadow-lg ring-4 ring-white shrink-0">
+                <img
+                  src={team[0].image}
+                  alt={team[0].name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div>
+                <h3 className="text-2xl font-bold mb-1">{team[0].name}</h3>
+                <p className="text-moong-red font-medium text-sm mb-4">{team[0].role}</p>
+                <p className="text-moong-muted text-lg leading-relaxed">{team[0].bio}</p>
+              </div>
+            </div>
+          </FadeIn>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            {team.slice(1).map((member, i) => (
               <FadeIn key={member.role} delay={i * 80}>
                 <div className="text-center">
                   <div className="w-28 h-28 md:w-32 md:h-32 mx-auto rounded-full overflow-hidden shadow-lg mb-4 ring-4 ring-moong-gray">
