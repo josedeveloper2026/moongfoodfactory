@@ -177,7 +177,7 @@ export default function Home() {
                 <img
                   src={IMAGES.lifestyle}
                   alt="Moong product lifestyle"
-                  className="w-full h-[350px] md:h-[450px] object-cover"
+                  className="w-full h-[350px] md:h-[450px] object-cover object-center"
                 />
               </div>
               <div>

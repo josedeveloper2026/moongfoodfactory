@@ -8,23 +8,17 @@ export const CONTACT = {
   linkedin: 'https://linkedin.com/company/moong',
 }
 
+const base = import.meta.env.BASE_URL
+
 export const IMAGES = {
-  heroJar:
-    'https://images.unsplash.com/photo-1582058092595-dc17acdfaa0d?w=800&q=80',
-  lifestyle:
-    'https://images.unsplash.com/photo-1553456557-f3cf112d858d?w=800&q=80',
-  jelly:
-    'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80',
-  novelty:
-    'https://images.unsplash.com/photo-1581447995989-55869a697a7a?w=600&q=80',
-  gift:
-    'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600&q=80',
-  seasonal:
-    'https://images.unsplash.com/photo-1606312619070-d48b4cbc6b13?w=600&q=80',
-  fruitJelly:
-    'https://images.unsplash.com/photo-1499195333224-3ce974eecb47?w=800&q=80',
-  factory:
-    'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=800&q=80',
+  heroJar: `${base}images/hero-jar.png`,
+  lifestyle: `${base}images/lifestyle.png`,
+  jelly: `${base}images/jelly.png`,
+  novelty: `${base}images/novelty.png`,
+  gift: `${base}images/gift.png`,
+  seasonal: `${base}images/seasonal.png`,
+  fruitJelly: `${base}images/fruit-jelly.png`,
+  factory: `${base}images/factory.png`,
   team: [
     'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&q=80',
     'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80',
