@@ -27,17 +27,18 @@ npm run preview
 
 ## Deploy on GitHub Pages
 
-The site deploys automatically to GitHub Pages when changes are pushed to `main`.
+The site deploys automatically when changes are pushed to `main`. The workflow builds the app and publishes to the `gh-pages` branch.
 
 **Live URL:** https://josedeveloper2026.github.io/moongfoodfactory/
 
 ### First-time setup
 
 1. Open the repo on GitHub → **Settings** → **Pages**
-2. Under **Build and deployment**, set **Source** to **GitHub Actions**
-3. Push to `main` (or re-run the **Deploy to GitHub Pages** workflow from the **Actions** tab)
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**
+3. Set **Branch** to `gh-pages` and folder to `/ (root)`
+4. Save, then wait for the **Deploy to GitHub Pages** workflow to finish in the **Actions** tab
 
-After the workflow finishes, the site will be available at the URL above.
+If the site shows a blank page, the Pages source is likely pointing at `main` instead of `gh-pages`. The `main` branch contains source code only — the built site lives on `gh-pages`.
 
 ## Tech Stack
 
