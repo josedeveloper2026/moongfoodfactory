@@ -25,6 +25,20 @@ npm run build
 npm run preview
 ```
 
+## Deploy on GitHub Pages
+
+The site deploys automatically to GitHub Pages when changes are pushed to `main`.
+
+**Live URL:** https://josedeveloper2026.github.io/moongfoodfactory/
+
+### First-time setup
+
+1. Open the repo on GitHub → **Settings** → **Pages**
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**
+3. Push to `main` (or re-run the **Deploy to GitHub Pages** workflow from the **Actions** tab)
+
+After the workflow finishes, the site will be available at the URL above.
+
 ## Tech Stack
 
 - React + TypeScript
